@@ -23,7 +23,7 @@ Based in Helsinki. Four years of working experience in Finland. Actively learnin
 
 ## Featured Projects
 
-### 🇫🇮 [FinnPermit Guide](https://migri-assistant.pages.dev) — Finnish Immigration RAG Chatbot
+### 🇫🇮 [FinnPermit Guide](https://finnpermit.com/) — Finnish Immigration RAG Chatbot
 > Production multilingual chatbot answering immigration questions exclusively from official Finnish government sources (migri.fi, kela.fi, vero.fi). 1,543 chunks indexed in Pinecone. Supports 10+ languages.
 
 `LangChain` `OpenAI` `Pinecone` `FastAPI` `Next.js` `Google Cloud Run` `Cloudflare Pages` `Docker`
